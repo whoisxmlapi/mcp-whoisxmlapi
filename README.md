@@ -16,7 +16,7 @@ The official [WhoisXML API](https://www.whoisxmlapi.com) MCP server: **41 first-
 
 ## Hosted endpoint (no install)
 
-Connect any remote-capable MCP client to the hosted server — authentication is via OAuth with your WhoisXML API key:
+Connect any remote-capable MCP client to the hosted server — authentication is via OAuth, where you sign in with your WhoisXML API account or enter your WhoisXML API key:
 
 ```
 https://mcp-hosted.whoisxmlapi.com/mcp
@@ -40,7 +40,7 @@ This repository is also a Gemini CLI extension that connects Gemini CLI to the h
 gemini extensions install https://github.com/whoisxmlapi/mcp-whoisxmlapi
 ```
 
-The next time you start `gemini`, it asks to open the sign-in page in your browser, where you enter your WhoisXML API key.
+The next time you start `gemini`, it asks to open the sign-in page in your browser, where you sign in with your WhoisXML API account or enter your WhoisXML API key.
 
 ## Run locally
 
